@@ -58,7 +58,7 @@ public final class FrmFormula1 extends javax.swing.JFrame {
         conectar(mniLimpiar, KeyEvent.VK_L, atajo, () -> enPestana(pnlBitacora, bitacora::limpiarFormulario));
         conectar(mniEliminar, KeyEvent.VK_DELETE, atajo, () -> enPestana(pnlBitacora, bitacora::eliminarSeleccionado));
         conectar(mniAcercaDe, KeyEvent.VK_F1, 0, () -> JOptionPane.showMessageDialog(this,
-                "Vértice Racing Engineering\nProyecto de Programación II · F1 22",
+                "FR Racing Engineering\nProyecto de Programación II · F1 22",
                 "Acerca de", JOptionPane.INFORMATION_MESSAGE));
     }
 
@@ -177,13 +177,13 @@ public final class FrmFormula1 extends javax.swing.JFrame {
         mniAcercaDe = new javax.swing.JMenuItem();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("Vértice Racing Engineering | F1 22");
+        setTitle("FR Racing Engineering");
 
         pnlCabecera.setLayout(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, 16, 10));
 
-        lblEquipo.setText("FR Racing Engineering");
         lblEquipo.setFont(new java.awt.Font("SansSerif", 1, 23)); // NOI18N
         lblEquipo.setForeground(new java.awt.Color(16, 35, 53));
+        lblEquipo.setText("FR Racing Engineering");
         pnlCabecera.add(lblEquipo);
 
         lblAplicacion.setText("Asistente de reglajes para F1 22");
@@ -254,8 +254,8 @@ public final class FrmFormula1 extends javax.swing.JFrame {
                 return canEdit [columnIndex];
             }
         });
-        tblReglajes.setRowHeight(24);
         tblReglajes.setFillsViewportHeight(true);
+        tblReglajes.setRowHeight(24);
         scrollReglajes.setViewportView(tblReglajes);
 
         pnlValores.add(scrollReglajes, java.awt.BorderLayout.CENTER);
@@ -510,8 +510,8 @@ public final class FrmFormula1 extends javax.swing.JFrame {
                 return canEdit [columnIndex];
             }
         });
-        tblPruebas.setRowHeight(24);
         tblPruebas.setFillsViewportHeight(true);
+        tblPruebas.setRowHeight(24);
         scrollPruebas.setViewportView(tblPruebas);
 
         pnlHistorial.add(scrollPruebas, java.awt.BorderLayout.CENTER);

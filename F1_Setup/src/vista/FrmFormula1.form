@@ -94,7 +94,7 @@
   </NonVisualComponents>
   <Properties>
     <Property name="defaultCloseOperation" type="int" value="3"/>
-    <Property name="title" type="java.lang.String" value="V&#xe9;rtice Racing Engineering | F1 22"/>
+    <Property name="title" type="java.lang.String" value="FR Racing Engineering"/>
   </Properties>
   <SyntheticProperties>
     <SyntheticProperty name="menuBar" type="java.lang.String" value="barraMenu"/>
@@ -130,13 +130,13 @@
       <SubComponents>
         <Component class="javax.swing.JLabel" name="lblEquipo">
           <Properties>
-            <Property name="text" type="java.lang.String" value="FR Racing Engineering"/>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="SansSerif" size="23" style="1"/>
             </Property>
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="35" green="23" red="10" type="rgb"/>
             </Property>
+            <Property name="text" type="java.lang.String" value="FR Racing Engineering"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="lblAplicacion">
@@ -333,8 +333,8 @@
                                 <Column editable="false" title="Propuesta" type="java.lang.Object"/>
                               </Table>
                             </Property>
-                            <Property name="rowHeight" type="int" value="24"/>
                             <Property name="fillsViewportHeight" type="boolean" value="true"/>
+                            <Property name="rowHeight" type="int" value="24"/>
                           </Properties>
                         </Component>
                       </SubComponents>
@@ -859,8 +859,8 @@
                             <Column editable="false" title="Resumen" type="java.lang.Object"/>
                           </Table>
                         </Property>
-                        <Property name="rowHeight" type="int" value="24"/>
                         <Property name="fillsViewportHeight" type="boolean" value="true"/>
+                        <Property name="rowHeight" type="int" value="24"/>
                       </Properties>
                     </Component>
                   </SubComponents>
